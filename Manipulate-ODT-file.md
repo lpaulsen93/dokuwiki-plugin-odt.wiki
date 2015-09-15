@@ -6,7 +6,7 @@ cp YOUR_FILE.odt YOUR_FILE.zip
 unzip YOUR_FILE.zip
 ```
 
-YOURFILE.zip extracted will look like the following:
+YOUR_FILE.zip extracted will look like the following:
 ```
 .
 ├── content.xml
