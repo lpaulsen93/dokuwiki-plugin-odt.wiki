@@ -19,3 +19,10 @@ YOUR_FILE.zip extracted will look like the following:
 ```
 
 # Reconstruct ODT file
+Assuming the content of your ODT file is located in YOUR_FILE directory.
+To reconstruct the ODT file, do the following:
+```
+cd YOUR_FILE/
+zip -0 -X ../YOUR_NEW_FILE.odt mimetype
+zip -r    ../YOUR_NEW_FILE.odt *
+```
