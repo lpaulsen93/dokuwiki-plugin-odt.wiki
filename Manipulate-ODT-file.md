@@ -26,3 +26,4 @@ cd YOUR_FILE/
 zip -0 -X ../YOUR_NEW_FILE.odt mimetype
 zip -r    ../YOUR_NEW_FILE.odt *
 ```
+YOUR_NEW_FILE.odt is created.
