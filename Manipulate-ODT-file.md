@@ -27,3 +27,6 @@ zip -0 -X ../YOUR_NEW_FILE.odt mimetype
 zip -r    ../YOUR_NEW_FILE.odt *
 ```
 YOUR_NEW_FILE.odt is created.
+
+# Links
+[Open Document Specification v1.2](https://www.oasis-open.org/standards#opendocumentv1.2)
