@@ -50,3 +50,15 @@ The function opens a span for deleted/strike-through text. Also see [[DokuWiki b
 ### deleted_close()
 The function closes a deleted/strike-through text span.
 
+## Code examples
+### Generating strong text
+
+The following code:
+```
+    $renderer->cdata('This is ');
+    $renderer->strong_open();
+    $renderer->cdata('bold');
+    $renderer->strong_close();
+    $renderer->cdata('text.');
+```
+generates "This is **bold** text."
