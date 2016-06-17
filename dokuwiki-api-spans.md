@@ -1,4 +1,7 @@
-The following functions for text spans exist:
+This section describes text formatting using span functions.
+
+# Simple span functions
+These are the basic span functions with a predefined style. These are also called for basic DokuWiki rendering and therefore the function declarations need to match the class **Doku_Renderer**.
 
 ### strong_open()
 The function opens a span for **bold** text. Also see [[DokuWiki basic text formatting|https://www.dokuwiki.org/wiki:syntax#basic_text_formatting]].
@@ -30,4 +33,8 @@ The function opens a span for superscript text. Also see [[DokuWiki basic text f
 ### superscript_close()
 The function closes a superscript text span.
 
+### deleted_open()
+The function opens a span for deleted/strike-through text. Also see [[DokuWiki basic text formatting|https://www.dokuwiki.org/wiki:syntax#basic_text_formatting]].
+### deleted_close()
+The function closes a deleted/strike-through text span.
 
