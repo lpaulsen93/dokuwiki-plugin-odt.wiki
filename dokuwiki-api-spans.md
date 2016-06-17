@@ -96,3 +96,52 @@ But e.g. omitting a close causes an error. The following code:
     $renderer->cdata('text.');
 ```
 generates an broken/invalid ODT document which can not be opened.
+
+# Advanced span functions
+The advanced span functions are not called for the standard basic DokuWiki text formatting. They can be used to create text formatting styles that are not covered by the simple span functions.
+
+### _odtSpanOpen($style_name)
+The function opens a span using the ODT style with name **$style_name**.
+
+### _odtSpanOpenUseCSS($element=NULL, $attributes=NULL, cssimportnew $import=NULL)
+The function opens a span using CSS. The text formatting created by the span will be as corresponding for a HTML element **$element** with attributes **$attributes**. **$import** holds the imported CSS code to use. This parameter is usually omitted. In that case the configured and imported DokuWiki CSS template code is used.
+
+### _odtSpanOpenUseProperties($properties)
+The function opens a span using **$properties**. **$properties** is supposed to be an array with key value pairs in which the key corresponds to CSS property names.
+
+### _odtSpanClose()
+The function closes a span.
+
+## Code examples for advanced span functions
+### Creating colored text with _odtSpanOpenUseProperties
+
+The following code:
+```php
+    $renderer->cdata('This is ');
+
+    $properties ['color'] = 'blue';
+    $renderer->_odtSpanOpenUseProperties($properties);
+
+    $renderer->cdata('blue');
+
+    $renderer->_odtSpanClose();
+
+    $renderer->cdata(' text.');
+```
+generates "This is blue text." with the word **blue** having a blue text color.
+
+### Creating colored text with _odtSpanOpenUseCSS
+
+The following code:
+```php
+    $renderer->cdata('This is ');
+
+    $renderer->_odtSpanOpenUseCSS(NULL, 'style="color: red;"');
+
+    $renderer->cdata('red');
+
+    $renderer->_odtSpanClose();
+
+    $renderer->cdata(' text.');
+```
+generates "This is red text." with the word **red** having a red text color.
