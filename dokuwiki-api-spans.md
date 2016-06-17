@@ -62,3 +62,17 @@ The following code:
     $renderer->cdata('text.');
 ```
 generates "This is **bold** text."
+
+### Combining styles
+
+Nested function calls can be used to generate a combination of text styles. The following code:
+```
+    $renderer->cdata('This is ');
+    $renderer->strong_open();
+    $renderer->emphasis_open();
+    $renderer->cdata('bold and italic');
+    $renderer->emphasis_close();
+    $renderer->strong_close();
+    $renderer->cdata('text.');
+```
+generates "This is **bold and italic** text."
