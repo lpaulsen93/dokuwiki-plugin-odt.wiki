@@ -1,23 +1,33 @@
 The following functions for text spans exist:
 
 ### strong_open()
-The function opens a span for **bold** text.
+The function opens a span for **bold** text. Also see [[DokuWiki basic text formatting|https://www.dokuwiki.org/wiki:syntax#basic_text_formatting]].
 ### strong_close()
 The function closes a **bold** text span.
 
 ### emphasis_open()
-The function opens a span for _italic_ text.
+The function opens a span for _italic_ text. Also see [[DokuWiki basic text formatting|https://www.dokuwiki.org/wiki:syntax#basic_text_formatting]].
 ### emphasis_close()
 The function closes a _italic_ text span.
 
 ### underline_open()
-The function opens a span for underlined text.
+The function opens a span for underlined text. Also see [[DokuWiki basic text formatting|https://www.dokuwiki.org/wiki:syntax#basic_text_formatting]].
 ### underline_close()
 The function closes a underlined text span.
 
 ### monospace_open()
-The function opens a span for monospace text.
+The function opens a span for monospace text. Also see [[DokuWiki basic text formatting|https://www.dokuwiki.org/wiki:syntax#basic_text_formatting]].
 ### monospace_close()
 The function closes a monospace text span.
+
+### subscript_open()
+The function opens a span for subscript text. Also see [[DokuWiki basic text formatting|https://www.dokuwiki.org/wiki:syntax#basic_text_formatting]].
+### subscript_close()
+The function closes a subscript text span.
+
+### superscript_open()
+The function opens a span for superscript text. Also see [[DokuWiki basic text formatting|https://www.dokuwiki.org/wiki:syntax#basic_text_formatting]].
+### superscript_close()
+The function closes a superscript text span.
 
 
