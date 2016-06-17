@@ -50,7 +50,7 @@ The function opens a span for deleted/strike-through text. Also see [[DokuWiki b
 ### deleted_close()
 The function closes a deleted/strike-through text span.
 
-## Code examples
+## Code examples for simple span functions
 ### Generating strong text
 
 The following code:
@@ -75,4 +75,24 @@ Nested function calls can be used to generate a combination of text styles. The 
     $renderer->strong_close();
     $renderer->cdata('text.');
 ```
-generates "This is _**bold and italic**_ text."
+generates "This is _**bold and italic**_ text.". This also works correct if the opening and closing sequence does not go from outside to inside and back:
+```
+    $renderer->cdata('This is ');
+    $renderer->strong_open();
+    $renderer->emphasis_open();
+    $renderer->cdata('bold and italic');
+    $renderer->strong_close();
+    $renderer->emphasis_close();
+    $renderer->cdata('text.');
+```
+But e.g. omitting a close causes an error. The following code:
+```
+    $renderer->cdata('This is ');
+    $renderer->strong_open();
+    $renderer->emphasis_open();
+    $renderer->cdata('bold and italic');
+    //$renderer->strong_close();
+    $renderer->emphasis_close();
+    $renderer->cdata('text.');
+```
+generates an broken/invalid ODT document which can not be opened.
