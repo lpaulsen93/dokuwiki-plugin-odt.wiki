@@ -75,4 +75,4 @@ Nested function calls can be used to generate a combination of text styles. The 
     $renderer->strong_close();
     $renderer->cdata('text.');
 ```
-generates "This is **bold and italic** text."
+generates "This is _**bold and italic**_ text."
