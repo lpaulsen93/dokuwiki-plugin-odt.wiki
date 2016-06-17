@@ -54,7 +54,7 @@ The function closes a deleted/strike-through text span.
 ### Generating strong text
 
 The following code:
-```
+```php
     $renderer->cdata('This is ');
     $renderer->strong_open();
     $renderer->cdata('bold');
@@ -66,7 +66,7 @@ generates "This is **bold** text."
 ### Combining styles
 
 Nested function calls can be used to generate a combination of text styles. The following code:
-```
+```php
     $renderer->cdata('This is ');
     $renderer->strong_open();
     $renderer->emphasis_open();
@@ -76,7 +76,7 @@ Nested function calls can be used to generate a combination of text styles. The 
     $renderer->cdata('text.');
 ```
 generates "This is _**bold and italic**_ text.". This also works correct if the opening and closing sequence does not go from outside to inside and back:
-```
+```php
     $renderer->cdata('This is ');
     $renderer->strong_open();
     $renderer->emphasis_open();
@@ -86,7 +86,7 @@ generates "This is _**bold and italic**_ text.". This also works correct if the 
     $renderer->cdata('text.');
 ```
 But e.g. omitting a close causes an error. The following code:
-```
+```php
     $renderer->cdata('This is ');
     $renderer->strong_open();
     $renderer->emphasis_open();
