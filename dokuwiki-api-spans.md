@@ -104,7 +104,7 @@ The advanced span functions are not called for the standard basic DokuWiki text 
 The function opens a span using the ODT style with name **$style_name**.
 
 ### _odtSpanOpenUseCSS($element=NULL, $attributes=NULL, cssimportnew $import=NULL)
-The function opens a span using CSS. The text formatting created by the span will be as corresponding for a HTML element **$element** with attributes **$attributes**. **$element** only needs to be specified if the HTML element which shall be sued for CSS selector matching shall be something different than **span**. **$import** holds the imported CSS code to use. This parameter is usually omitted. In that case the configured and imported DokuWiki CSS template code is used.
+The function opens a span using CSS. The text formatting created by the span will be as corresponding for a HTML element **$element** with attributes **$attributes**. **$element** only needs to be specified if the HTML element which shall be used for CSS selector matching shall be something different than **span**. **$import** holds the imported CSS code to use. This parameter is usually omitted. In that case the configured and imported DokuWiki CSS template code is used.
 
 ### _odtSpanOpenUseProperties($properties)
 The function opens a span using **$properties**. **$properties** is supposed to be an array with key value pairs in which the key corresponds to CSS property names.
@@ -145,3 +145,25 @@ The following code:
     $renderer->cdata(' text.');
 ```
 generates "This is red text." with the word **red** having a red text color.
+
+### _odtSpanOpenUseCSS also uses imported CSS code
+Let's assume that in the DokuWiki CSS template code the following rule exists:
+```css
+.myclass {
+    background-color: blue;
+}
+```
+
+In such a case the following code:
+```php
+    $renderer->cdata('This is ');
+
+    $renderer->_odtSpanOpenUseCSS(NULL, 'class="myclass" style="color: red;"');
+
+    $renderer->cdata('red');
+
+    $renderer->_odtSpanClose();
+
+    $renderer->cdata(' text.');
+```
+generates "This is red text." with the word **red** having a red text color and a **blue** background-color.
