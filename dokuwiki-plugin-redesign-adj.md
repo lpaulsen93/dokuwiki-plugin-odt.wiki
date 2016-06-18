@@ -35,13 +35,13 @@ The **Remarks** column can be used to give some more  detailed information about
 | Keyboard       | To check:question:          |               |                                           |
 | LaTex          | To check:question:          |               |                                           |
 | Math2          | To check:question:          |               |                                           |
-| Mimetex        | Still works :ok:            |               |                                           |
+| Mimetex        | Still works :ok:            |               | No action required.                       |
 | Note           | To check:question:          |               |                                           |
 | Nspages        | To check:question:          |               |                                           |
-| Pagebreak      | To check:question:          |               |                                           |
+| Pagebreak      | Still works :ok:            |               | No action required.                       |
 | Sapnotelink    | To check:question:          |               |                                           |
 | Stars2         | To check:question:          |               |                                           |
 | Typography     | To check:question:          |               |                                           |
 | Wrap           | To check:question:          |               |                                           |
-| Switchpanel    | Still works :ok:            |               |                                           |
-| Var            | Still works :ok:            |               |                                           |
+| Switchpanel    | Still works :ok:            |               | No action required.                       |
+| Var            | Still works :ok:            |               | No action required.                       |
