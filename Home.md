@@ -15,6 +15,7 @@ Please follow the links below:
 # Adjusting to the redesign branch
 
 :exclamation: This API documentation describes the redesign branch. :exclamation:
+
 Many DokuWiki plugins might have to be adjusted to work with the redesign branch. Here are some links to the adjustment process:
 
   * The [[Plugins list|dokuwiki-plugin-redesign-adj]] page shows all known plugins with ODT support and their current state regarding the adjustment process
