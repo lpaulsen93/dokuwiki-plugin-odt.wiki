@@ -6,7 +6,7 @@ These are the basic paragraph functions with a predefined style. These are also 
 ### p_open($style=NULL)
 The function opens a new paragraph using the style with name **$style**. If **$style** is omitted then the standard style **'Text_20_body'** will be used, also see file _styles.xml_. The function **only** opens a new paragraph if there is no paragraph opened already.
 ### p_close()
-The function closes a paragraph if any paragraph is open. If the function is called without an paragraph being open then it will have no effect. So the function can be called to make sure an eventually open paragraph is closed without fearing an error.
+The function closes a paragraph if any paragraph is open. If the function is called without an paragraph being open then it will have no effect. So the function can be called to make sure an eventually open paragraph is closed without fearing an error in case no paragraph is open.
 
 ---
 
@@ -52,23 +52,21 @@ The following code:
 
     $renderer->p_close();
 ```
-generates "This is blue text." with the word **blue** having a blue text color.
+generates "This is text in a border." with a black dashed border around it.
 
-### Creating colored text with _odtSpanOpenUseCSS
+### Creating a paragraph in a border using CSS directly
 
 The following code:
 ```php
-    $renderer->cdata('This is ');
+    $renderer->p_close();
+    $properties ['border'] = '2pt dashed black';
+    $renderer->_odtParagraphOpenUseCSS(NULL, 'style="border:2pt dashed blue;"');
 
-    $renderer->_odtSpanOpenUseCSS(NULL, 'style="color: red;"');
+    $renderer->cdata('This is text in a border.');
 
-    $renderer->cdata('red');
-
-    $renderer->_odtSpanClose();
-
-    $renderer->cdata(' text.');
+    $renderer->p_close();
 ```
-generates "This is red text." with the word **red** having a red text color.
+generates "This is text in a border." with a blue dashed border around it.
 
 ### _odtSpanOpenUseCSS also uses imported CSS code
 Let's assume that in the DokuWiki CSS template code the following rule exists:
