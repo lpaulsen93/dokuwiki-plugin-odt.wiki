@@ -1,2 +1,4 @@
+# Call delegation flow
+The following picture shows how function calls from the outside are delegated inside the ODT plugin.
 
-file:///home/lars/Schreibtisch/Renderer-ODT-Delegation.png
+[[https://github.com/LarsGit223/dokuwiki-plugin-odt/blob/redesign/documentation/Renderer-ODT-Delegation.png]]
