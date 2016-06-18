@@ -29,4 +29,11 @@ The following code:
 ```
 generates a paragraph with the content "This is predefined text" using the style named "Preformatted_20_Text".
 
+# Advanced paragraph functions
+The advanced paragraph functions are not called from the DokuWiki parser. They can be used to create paragraphs with your own styles.
 
+### _odtParagraphOpenUseCSS($element=NULL, $attributes=NULL, cssimportnew $import=NULL)
+The function opens a paragraph using CSS. The style created for the paragraph will be as corresponding for a HTML element **$element** with attributes **$attributes**. **$element** only needs to be specified if the HTML element which shall be used for CSS selector matching shall be something different than **p**. **$import** holds the imported CSS code to use. This parameter is usually omitted. In that case the configured and imported DokuWiki CSS template code is used.
+
+### _odtParagraphOpenUseProperties($properties)
+The function opens a paragraph using **$properties**. **$properties** is supposed to be an array with key value pairs in which the key corresponds to CSS property names.
