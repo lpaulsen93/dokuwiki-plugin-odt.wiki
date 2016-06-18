@@ -17,31 +17,31 @@ The **Remarks** column can be used to give some more  detailed information about
 
 ## Plugin list
 
-| Plugin name    | State                   | Assigned to   | Remarks                                   |
-| -------------- | ----------------------- | ------------- | ----------------------------------------- |
-| Changemarks    | To check:question:      |               |                                           |
-| Chem           | To check:question:      |               |                                           |
-| Color          | To check:question:      |               |                                           |
-| Columns        | To check:question:      |               |                                           |
-| Comment        | To check:question:      |               |                                           |
-| Definitionlist | To check:question:      |               |                                           |
-| DivAlign2      | To check:question:      |               |                                           |
-| Emphasis       | To check:question:      |               |                                           |
-| Exttab3        | To check:question:      |               |                                           |
-| Fields         | To check:question:      |               |                                           |
-| Filelist       | To check:question:      |               |                                           |
-| Geotag         | To check:question:      |               |                                           |
-| Include        | To check:question:      |               |                                           |
-| Keyboard       | To check:question:      |               |                                           |
-| LaTex          | To check:question:      |               |                                           |
-| Math2          | To check:question:      |               |                                           |
-| Mimetex        | To check:question:      |               |                                           |
-| Note           | To check:question:      |               |                                           |
-| Nspages        | To check:question:      |               |                                           |
-| Pagebreak      | To check:question:      |               |                                           |
-| Sapnotelink    | To check:question:      |               |                                           |
-| Stars2         | To check:question:      |               |                                           |
-| Typography     | To check:question:      |               |                                           |
-| Wrap           | To check:question:      |               |                                           |
-| Switchpanel    | Still works :ok:        |               |                                           |
-| Var            | Still works :ok:        |               |                                           |
+| Plugin name    | State                       | Assigned to   | Remarks                                   |
+| -------------- | --------------------------- | ------------- | ----------------------------------------- |
+| Changemarks    | To check:question:          |               |                                           |
+| Chem           | To check:question:          |               |                                           |
+| Color          | To check:question:          |               |                                           |
+| Columns        | To check:question:          |               |                                           |
+| Comment        | To check:question:          |               |                                           |
+| Definitionlist | To check:question:          |               |                                           |
+| DivAlign2      | To check:question:          |               |                                           |
+| Emphasis       | **Needs Adjustment** :boom: |                                           |
+| Exttab3        | To check:question:          |               |                                           |
+| Fields         | To check:question:          |               |                                           |
+| Filelist       | To check:question:          |               |                                           |
+| Geotag         | To check:question:          |               |                                           |
+| Include        | To check:question:          |               |                                           |
+| Keyboard       | To check:question:          |               |                                           |
+| LaTex          | To check:question:          |               |                                           |
+| Math2          | To check:question:          |               |                                           |
+| Mimetex        | To check:question:          |               |                                           |
+| Note           | To check:question:          |               |                                           |
+| Nspages        | To check:question:          |               |                                           |
+| Pagebreak      | To check:question:          |               |                                           |
+| Sapnotelink    | To check:question:          |               |                                           |
+| Stars2         | To check:question:          |               |                                           |
+| Typography     | To check:question:          |               |                                           |
+| Wrap           | To check:question:          |               |                                           |
+| Switchpanel    | Still works :ok:            |               |                                           |
+| Var            | Still works :ok:            |               |                                           |
