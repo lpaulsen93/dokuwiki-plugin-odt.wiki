@@ -58,6 +58,7 @@ generates "This is text in a border." with a black dashed border around it.
 
 The following code:
 ```php
+    // Make sure to close any eventually open paragraph first!
     $renderer->p_close();
     $renderer->_odtParagraphOpenUseCSS(NULL, 'style="border:2pt dashed blue;"');
 
@@ -77,6 +78,7 @@ Let's assume that in the DokuWiki CSS template code the following rule exists:
 
 In such a case the following code:
 ```php
+    // Make sure to close any eventually open paragraph first!
     $renderer->p_close();
     $renderer->_odtParagraphOpenUseCSS(NULL, 'class="myclass" style="border:2pt dashed blue;"');
 
