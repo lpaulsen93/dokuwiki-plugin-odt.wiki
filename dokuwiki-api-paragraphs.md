@@ -59,7 +59,6 @@ generates "This is text in a border." with a black dashed border around it.
 The following code:
 ```php
     $renderer->p_close();
-    $properties ['border'] = '2pt dashed black';
     $renderer->_odtParagraphOpenUseCSS(NULL, 'style="border:2pt dashed blue;"');
 
     $renderer->cdata('This is text in a border.');
@@ -68,24 +67,21 @@ The following code:
 ```
 generates "This is text in a border." with a blue dashed border around it.
 
-### _odtSpanOpenUseCSS also uses imported CSS code
+### _odtParagraphOpenUseCSS also uses imported CSS code
 Let's assume that in the DokuWiki CSS template code the following rule exists:
 ```css
 .myclass {
-    background-color: blue;
+    margin-left: 5cm;
 }
 ```
 
 In such a case the following code:
 ```php
-    $renderer->cdata('This is ');
+    $renderer->p_close();
+    $renderer->_odtParagraphOpenUseCSS(NULL, 'class="myclass" style="border:2pt dashed blue;"');
 
-    $renderer->_odtSpanOpenUseCSS(NULL, 'class="myclass" style="color: red;"');
+    $renderer->cdata('This is text in a border.');
 
-    $renderer->cdata('red');
-
-    $renderer->_odtSpanClose();
-
-    $renderer->cdata(' text.');
+    $renderer->p_close();
 ```
 generates "This is red text." with the word **red** having a red text color and a **blue** background-color.
