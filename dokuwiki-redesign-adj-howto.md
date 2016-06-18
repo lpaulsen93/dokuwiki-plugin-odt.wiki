@@ -1,6 +1,6 @@
 # How-To-Adjust
 
-This page gives some hints an tips about how to adjust a plugin to the redesign branch. It is work-in-progress.
+This page gives some hints and tips about how to adjust a plugin to the redesign branch. It is work-in-progress.
 
 ## Keeping backwards compatibility
 
