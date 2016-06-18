@@ -8,6 +8,11 @@ The function opens a new paragraph using the style with name **$style**. If **$s
 ### p_close()
 The function closes a paragraph.
 
+---
+
+### preformatted($text)
+The function opens a new paragraph using style **Preformatted_20_Text**, adds the **$text** and closes the paragraph immediately. Leading newlines are removed. An empty line at the end of **$text** is removed to. Linebreaks ("\n") are converted to "\<text:line-break/\>". Tabs ("\t") are converted to "\<text:tab/\>". Space are preserved by e.g. replacing 3 spaces with "\<text:s text:c="3"/\>".
+
 ## Code examples for simple paragraph functions
 ### Generate a paragraph with style 'predefined'
 
