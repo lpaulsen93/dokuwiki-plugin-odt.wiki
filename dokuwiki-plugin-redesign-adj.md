@@ -35,7 +35,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Keyboard       | To check:question:          |               |                                           |
 | LaTex          | To check:question:          |               |                                           |
 | Math2          | To check:question:          |               |                                           |
-| Mimetex        | To check:question:          |               |                                           |
+| Mimetex        | Still works :ok:            |               |                                           |
 | Note           | To check:question:          |               |                                           |
 | Nspages        | To check:question:          |               |                                           |
 | Pagebreak      | To check:question:          |               |                                           |
