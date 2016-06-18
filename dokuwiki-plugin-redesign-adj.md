@@ -26,7 +26,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Comment        | To check:question:          |               |                                           |
 | Definitionlist | To check:question:          |               |                                           |
 | DivAlign2      | To check:question:          |               |                                           |
-| Emphasis       | **Needs Adjustment** :boom: |                                           |
+| Emphasis       | Needs Adjustment :boom:     |               |                                           |
 | Exttab3        | To check:question:          |               |                                           |
 | Fields         | To check:question:          |               |                                           |
 | Filelist       | To check:question:          |               |                                           |
