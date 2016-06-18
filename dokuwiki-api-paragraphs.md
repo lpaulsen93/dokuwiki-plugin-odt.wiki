@@ -86,4 +86,4 @@ In such a case the following code:
 
     $renderer->p_close();
 ```
-generates "This is red text." with the word **red** having a red text color and a **blue** background-color.
+generates "This is text in a border." with a blue dashed border around it. Additionally the paragraph is indented by 5 centimertes beacuase of the left margin set in _.myclass_.
