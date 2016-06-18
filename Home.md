@@ -10,7 +10,9 @@ This wiki is intended to give some more information for developers.
 Please follow the links below:
 
   * [[API|dokuwiki-api]] documentation, interface for DokuWiki plugins
+  * [[Design|design]] documentation
   * some info on [[manipulating ODT files|Manipulate-ODT-file]]
+
 
 # Adjusting to the redesign branch
 
