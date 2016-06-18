@@ -19,7 +19,7 @@ The **Remarks** column can be used to give some more  detailed information about
 
 | Plugin name    | State                       | Assigned to   | Remarks                                   |
 | -------------- | --------------------------- | ------------- | ----------------------------------------- |
-| Changemarks    | To check:question:          |               |                                           |
+| Changemarks    | Needs Adjustment :boom:     |               |                                           |
 | Chem           | To check:question:          |               |                                           |
 | Color          | To check:question:          |               |                                           |
 | Columns        | To check:question:          |               |                                           |
