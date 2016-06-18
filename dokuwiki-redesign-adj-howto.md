@@ -25,3 +25,13 @@ Instead call **cdata()** to add plain text:
 ```php
     $renderer->cdata ('This text WILL be added to the document!');
 ```
+
+## Replacing _odtSpanOpenUseCSSStyle()
+The function **_odtSpanOpenUseCSSStyle()** has been replaced by the more general function **_odtSpanOpenUseCSS()**. So code like the code below:
+```php
+    $renderer->_odtSpanOpenUseCSSStyle ('color:blue;font-weight:bold;');
+```
+can simply be replaced with this code:
+```php
+    $renderer->_odtSpanOpenUseCSS (NULL, 'style="color:blue;font-weight:bold;"');
+```
