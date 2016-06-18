@@ -43,5 +43,5 @@ The **Remarks** column can be used to give some more  detailed information about
 | Stars2         | To check:question:      |               |                                           |
 | Typography     | To check:question:      |               |                                           |
 | Wrap           | To check:question:      |               |                                           |
-| Switchpanel    | To check:question:      |               |                                           |
+| Switchpanel    | Still works:ok:         |               |                                           |
 | Var            | To check:question:      |               |                                           |
