@@ -6,7 +6,7 @@ These are the basic paragraph functions with a predefined style. These are also 
 ### p_open($style=NULL)
 The function opens a new paragraph using the style with name **$style**. If **$style** is omitted then the standard style **'Text_20_body'** will be used, also see file _styles.xml_. The function **only** opens a new paragraph if there is no paragraph opened already.
 ### p_close()
-The function closes a paragraph.
+The function closes a paragraph if any paragraph is open. If the function is called without an paragraph being open then it will have no effect. So the function can be called to make sure an eventually open paragraph is closed without fearing an error.
 
 ---
 
@@ -37,3 +37,57 @@ The function opens a paragraph using CSS. The style created for the paragraph wi
 
 ### _odtParagraphOpenUseProperties($properties)
 The function opens a paragraph using **$properties**. **$properties** is supposed to be an array with key value pairs in which the key corresponds to CSS property names. Use **p_close()** to close the paragraph.
+
+## Code examples for advanced paragraph functions
+### Creating a paragraph with a border
+
+The following code:
+```php
+    // Make sure to close any eventually open paragraph first!
+    $renderer->p_close();
+    $properties ['border'] = '2pt dashed black';
+    $renderer->_odtParagraphOpenUseProperties($properties);
+
+    $renderer->cdata('This is text in a border.');
+
+    $renderer->p_close();
+```
+generates "This is blue text." with the word **blue** having a blue text color.
+
+### Creating colored text with _odtSpanOpenUseCSS
+
+The following code:
+```php
+    $renderer->cdata('This is ');
+
+    $renderer->_odtSpanOpenUseCSS(NULL, 'style="color: red;"');
+
+    $renderer->cdata('red');
+
+    $renderer->_odtSpanClose();
+
+    $renderer->cdata(' text.');
+```
+generates "This is red text." with the word **red** having a red text color.
+
+### _odtSpanOpenUseCSS also uses imported CSS code
+Let's assume that in the DokuWiki CSS template code the following rule exists:
+```css
+.myclass {
+    background-color: blue;
+}
+```
+
+In such a case the following code:
+```php
+    $renderer->cdata('This is ');
+
+    $renderer->_odtSpanOpenUseCSS(NULL, 'class="myclass" style="color: red;"');
+
+    $renderer->cdata('red');
+
+    $renderer->_odtSpanClose();
+
+    $renderer->cdata(' text.');
+```
+generates "This is red text." with the word **red** having a red text color and a **blue** background-color.
