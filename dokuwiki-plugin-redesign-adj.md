@@ -44,4 +44,4 @@ The **Remarks** column can be used to give some more  detailed information about
 | Typography     | To check:question:      |               |                                           |
 | Wrap           | To check:question:      |               |                                           |
 | Switchpanel    | Still works :ok:        |               |                                           |
-| Var            | To check:question:      |               |                                           |
+| Var            | Still works :ok:        |               |                                           |
