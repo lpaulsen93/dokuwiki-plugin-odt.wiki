@@ -13,6 +13,11 @@ The function closes a paragraph.
 ### preformatted($text)
 The function opens a new paragraph using style **Preformatted_20_Text**, adds the **$text** and closes the paragraph immediately. Leading newlines are removed. An empty line at the end of **$text** is removed to. Linebreaks ("\n") are converted to "\<text:line-break/\>". Tabs ("\t") are converted to "\<text:tab/\>". Space are preserved by e.g. replacing 3 spaces with "\<text:s text:c="3"/\>".
 
+---
+
+### _highlight($type, $text, $language=null)
+The function opens a paragraph and inserts **$text** in it using GeSHi (also see https://www.dokuwiki.org/devel:geshi) for syntax highlighting. The paragraph is closed immediately. If **$type** is set to "file" then the style **Source_20_File** will be used, otherwise **Source_20_Code** will be used. If **$language** is set to NULL only preformatted text will be generated without syntax highlighting.
+
 ## Code examples for simple paragraph functions
 ### Generate a paragraph with style 'predefined'
 
