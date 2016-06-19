@@ -42,3 +42,31 @@ The following code:
     $renderer->_odtAddImage ($imagepath, $width.'cm', $height.'cm'); 
 ```
 adds the image **/home/myuser/pictures/myimage.png** to the document with a maximum size of 300x300 px, respecting the X/Y ratio. The image will be scaled down if required but will not be scaled up. If the image is smaller then the original size will be used.
+
+### Add an string as an SVG image
+
+The following code:
+```php
+    $SVGcode =
+'<svg width="400" height="400">
+  <rect width="400" height="400" style="fill:rgb(0,0,255);stroke-width:3;stroke:rgb(0,0,0)"/>
+  Example-Image
+</svg>';
+    $renderer->_addStringAsSVGImage($SVGcode);
+```
+will add an SVG coded blue rectangle to the document. In that way you can dynamically calculate drwaings using SVG and add them to your ODT document.
+
+### Add an string as an SVG image, scaled to maximum page width
+The following code:
+```php
+    $SVGcode =
+'<svg width="400" height="400">
+  <rect width="400" height="400" style="fill:rgb(0,0,255);stroke-width:3;stroke:rgb(0,0,0)"/>
+  Example-Image
+</svg>';
+
+    $widthInCm = $renderer->_getAbsWidthMindMargins();
+    $heightInCm = $widthInCm * ($iHeightSvg/$iWidthSvg);
+    $renderer->_addStringAsSVGImage($SVGcode, $widthInCm.'cm', $heightInCm.'cm');
+```
+will add the same SVG coded blue rectangle to the document but scaled up to the maximal page width.
