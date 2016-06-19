@@ -44,7 +44,8 @@ The **Remarks** column can be used to give some more  detailed information about
 | Note           | :question: To check          |               |                                           |
 | Nspages        | :question: To check        |               |                                           |
 | Pagebreak      | :ok: Still works            |               | No action required.                       |
-| Sapnotelink    | :hourglass: In Progress      |    LMS235     |                                           |
+| Sapnotelink    | :white_check_mark: see [Commit][4]         | LMS235              | Add Support for old and new version                                          |
+
 | Stars2         | :question: To check          |               |                                           |
 | Typography     | :question: To check          |               |                                           |
 | Wrap           | :question: To check          |               |                                           |
@@ -55,3 +56,4 @@ The **Remarks** column can be used to give some more  detailed information about
 [1]: https://github.com/dokufreaks/plugin-changemarks/pull/5
 [2]: https://github.com/Klap-in/dokuwiki-plugin-emphasis/pull/10
 [3]: https://github.com/ssahara/dw-plugin-exttable/pull/11
+[4]: https://github.com/LMS235/dokuwiki-plugin-sapnotelink/commit/5ecbbf5d00224a27784cf75e88f695cf5a29b69e
