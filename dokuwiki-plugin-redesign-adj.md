@@ -44,12 +44,12 @@ The **Remarks** column can be used to give some more  detailed information about
 | Note           | :question: To check          |               |                                           |
 | Nspages        | :question: To check        |               |                                           |
 | Pagebreak      | :ok: Still works            |               | No action required.                       |
-| Sapnotelink    | :question: To check          |               |                                           |
+| Sapnotelink    | :hourglass: **In Progress    |    LMS235     |                                           |
 | Stars2         | :question: To check          |               |                                           |
 | Typography     | :question: To check          |               |                                           |
 | Wrap           | :question: To check          |               |                                           |
 | Switchpanel    | :ok: Still works             |               | No action required.                       |
-| Var            | :ok: Still works _________________     |               | No action required.                       |
+| Var            | :ok: Still works             |               | No action required.                       |
 
 
 [1]: https://github.com/dokufreaks/plugin-changemarks/pull/5
