@@ -41,4 +41,4 @@ The following code:
     // So we have to append 'cm' to it.
     $renderer->_odtAddImage ($imagepath, $width.'cm', $height.'cm'); 
 ```
-adds the image **/home/myuser/pictures/myimage.png** to the document in with a maximum size of 300x300 px, respecting the X/Y ratio. The image will be scaled down if required but will not be scaled up. If the image is smaller then the original size will be used.
+adds the image **/home/myuser/pictures/myimage.png** to the document with a maximum size of 300x300 px, respecting the X/Y ratio. The image will be scaled down if required but will not be scaled up. If the image is smaller then the original size will be used.
