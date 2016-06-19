@@ -26,7 +26,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Comment        | :question: To check         |               |                                           |
 | Definitionlist | :question: To check         |               |                                           |
 | DivAlign2      | :question: To check        |               |                                           |
-| Emphasis       | :ballot_box_with_check: see [PR][2]| LarsDW223    |                                   |
+| Emphasis       | :white_check_mark: see [PR][2]| LarsDW223    |                                   |
 | Exttab3        | :white_check_mark: Done  see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
 | Fields         | :question: To check          |               |                                           |
 | Filelist       | :boom: Needs Adjustment      |               |                                           |
