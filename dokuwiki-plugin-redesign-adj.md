@@ -19,7 +19,7 @@ The **Remarks** column can be used to give some more  detailed information about
 
 | Plugin name    | State                       | Assigned to   | Remarks                                   |
 | -------------- | --------------------------- | ------------- | ----------------------------------------- |
-| Changemarks    | Needs Adjustment :boom:     |               |                                           |
+| Changemarks    | Pull-Request :ballot_box_with_check: | LarsDW223 | Unfortunately backwards compatibility to previous ODT plugin versions will be broken but some code duplication could be removed and the code is smaller (no helper required any more). |
 | Chem           | To check:question:          |               |                                           |
 | Color          | To check:question:          |               |                                           |
 | Columns        | To check:question:          |               |                                           |
