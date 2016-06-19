@@ -44,8 +44,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Note           | :question: To check          |               |                                           |
 | Nspages        | :question: To check        |               |                                           |
 | Pagebreak      | :ok: Still works            |               | No action required.                       |
-| Sapnotelink    | :white_check_mark: see [Commit][4]         | LMS235              | Add Support for old and new version                                          |
-
+| Sapnotelink    | :white_check_mark: see [Commit][4] | LMS235              | Add Support for old and new version                                          |
 | Stars2         | :question: To check          |               |                                           |
 | Typography     | :question: To check          |               |                                           |
 | Wrap           | :question: To check          |               |                                           |
