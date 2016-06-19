@@ -22,3 +22,4 @@ Many DokuWiki plugins might have to be adjusted to work with the redesign branch
 
   * The [[Plugins list|dokuwiki-plugin-redesign-adj]] page shows all known plugins with ODT support and their current state regarding the adjustment process
   * The [[How-To-Adjust|dokuwiki-redesign-adj-howto]] page gives some hints and tips about how the adjustment is done
+  * The [[To-Do-List|dokuwiki-plugin-redesign-todo]] page shows which points in the ODT plugin itself are open. This list might be incomplete. But I do not want to create a list of issues for things that just have not been done yet.
