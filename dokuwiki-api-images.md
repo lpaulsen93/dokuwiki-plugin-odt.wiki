@@ -1,0 +1,7 @@
+This section describes the functions used to insert images.
+
+### _odtAddImage($src, $width = NULL, $height = NULL, $align = NULL, $title = NULL, $style = NULL, $returnonly = false)
+The function adds the image with path **$src** to the document. **$src** is the local path to the image file. **$width** and **$height** can be specified to specify in which size the image shall be displayed. If omitted the image will be displayed in full size. **$align** gives the alignment to use and can have the values 'left', 'center' and 'right'. **$title** specifies the title for the picture. **$style** can be used to give an alternative **draw:style-name** for the image but is usually omitted. If given the value in **$align** will have no effect. Parameter **$returnonly** is for internal use only in case the function is called by the DokuWiki core/parser and should simple be omitted by plugins.
+
+### _odtGetImageSize($src, $maxwidth=NULL, $maxheight=NULL)
+The function returns the size of image **$src** as an array($width, $height). **$src** is the local path to the image file. **$maxwidth** and **$maxheight** specify the maximum size to be returned. If the image is actually smaller or equal to the given maximum size then the size returned is the original image size. Otherwise the size returend is shrinked to fit to the given maximum size with respect to the X/Y ratio.
