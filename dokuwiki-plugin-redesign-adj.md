@@ -17,31 +17,36 @@ The **Remarks** column can be used to give some more  detailed information about
 
 ## Plugin list
 
-| Plugin name    | State                       | Assigned to   | Remarks                                   |
+| Plugin name    | State                    | Assigned to   | Remarks                                   |
 | -------------- | --------------------------- | ------------- | ----------------------------------------- |
-| Changemarks    | Pull-Request :ballot_box_with_check: | LarsDW223 | Unfortunately backwards compatibility to previous ODT plugin versions will be broken but some code duplication could be removed and the code is smaller (no helper required any more). |
-| Chem           | To check:question:          |               |                                           |
-| Color          | To check:question:          |               |                                           |
-| Columns        | To check:question:          |               |                                           |
-| Comment        | To check:question:          |               |                                           |
-| Definitionlist | To check:question:          |               |                                           |
-| DivAlign2      | To check:question:          |               |                                           |
-| Emphasis       | Pull-Request :ballot_box_with_check: | LarsDW223    |                                   |
-| Exttab3        | Done :white_check_mark:     | LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
-| Fields         | To check:question:          |               |                                           |
-| Filelist       | Needs Adjustment :boom:     |               |                                           |
-| Geotag         | To check:question:          |               |                                           |
-| Include        | To check:question:          |               |                                           |
-| Keyboard       | To check:question:          |               |                                           |
-| LaTex          | To check:question:          |               |                                           |
-| Math2          | To check:question:          |               |                                           |
-| Mimetex        | Still works :ok:            |               | No action required.                       |
-| Note           | To check:question:          |               |                                           |
-| Nspages        | To check:question:          |               |                                           |
-| Pagebreak      | Still works :ok:            |               | No action required.                       |
-| Sapnotelink    | To check:question:          |               |                                           |
-| Stars2         | To check:question:          |               |                                           |
-| Typography     | To check:question:          |               |                                           |
-| Wrap           | To check:question:          |               |                                           |
-| Switchpanel    | Still works :ok:            |               | No action required.                       |
-| Var            | Still works :ok:            |               | No action required.                       |
+| Changemarks    |  :ballot_box_with_check: see [PR][1] | LarsDW223 | Unfortunately backwards compatibility to previous ODT plugin versions will be broken but some code duplication could be removed and the code is smaller (no helper required any more). |
+| Chem           | :question: To check         |               |                                           |
+| Color          | :question: To check         |               |                                           |
+| Columns        | :question: To check         |               |                                           |
+| Comment        | :question: To check         |               |                                           |
+| Definitionlist | :question: To check         |               |                                           |
+| DivAlign2      | :question: To check        |               |                                           |
+| Emphasis       | :ballot_box_with_check: see [PR][2]| LarsDW223    |                                   |
+| Exttab3        | :white_check_mark: Done  see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
+| Fields         | :question: To check          |               |                                           |
+| Filelist       | :boom: Needs Adjustment      |               |                                           |
+| Geotag         | :question: To check         |               |                                           |
+| Include        | :question: To check         |               |                                           |
+| Keyboard       | :question: To check         |               |                                           |
+| LaTex          | :question: To check         |               |                                           |
+| Math2          | :question: To check          |               |                                           |
+| Mimetex        | :ok: Still works             |               | No action required.                       |
+| Note           | :question: To check          |               |                                           |
+| Nspages        | :question: To check        |               |                                           |
+| Pagebreak      | :ok: Still works            |               | No action required.                       |
+| Sapnotelink    | :question: To check          |               |                                           |
+| Stars2         | :question: To check          |               |                                           |
+| Typography     | :question: To check          |               |                                           |
+| Wrap           | :question: To check          |               |                                           |
+| Switchpanel    | :ok: Still works             |               | No action required.                       |
+| Var            | :ok: Still works _________________     |               | No action required.                       |
+
+
+[1]: https://github.com/dokufreaks/plugin-changemarks/pull/5
+[2]: https://github.com/Klap-in/dokuwiki-plugin-emphasis/pull/10
+[3]: https://github.com/ssahara/dw-plugin-exttable/pull/11
