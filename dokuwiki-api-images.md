@@ -54,7 +54,7 @@ The following code:
 </svg>';
     $renderer->_addStringAsSVGImage($SVGcode);
 ```
-will add an SVG coded blue rectangle to the document. In that way you can dynamically calculate drwaings using SVG and add them to your ODT document.
+will add an SVG coded blue rectangle to the document. In that way you can dynamically calculate drawings using SVG and add them to your ODT document.
 
 ### Add an string as an SVG image, scaled to maximum page width
 The following code:
