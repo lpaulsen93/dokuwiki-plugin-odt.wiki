@@ -3,3 +3,7 @@ This section describes link creation using the basic link functions which are al
 ### externallink($url, $name = NULL, $returnonly = false)
 Call this function to create an external link. **$url** gives the URL to link to. **$name** gives an alternative text to show instead of the link URL itself. Parameter **$returnonly** is for internal use only in case the function is called by the DokuWiki core/parser and should simply be omitted by plugins.
 
+---
+
+### internallink($id, $name = NULL, $returnonly = false)
+Call this function to create an internal link. **$id** gives the page id to link to, e.g. 'wiki:syntax'. **$name** gives an alternative text to show instead of the page id itself. Parameter **$returnonly** is for internal use only in case the function is called by the DokuWiki core/parser and should simply be omitted by plugins.
