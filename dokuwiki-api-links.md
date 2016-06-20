@@ -58,3 +58,7 @@ The following code:
     $renderer->emaillink('john_doe@somedomain.com', 'Send a mail to John.');
 ```
 generates an e-mail link for the mail address **john_doe@somedomain.com**. Instead of the mail address the text "Send a mail to John." will be displayed. On clicking on the e-mail link, a mail client will be opened to send a mail to "John".
+
+# Link styles used by the ODT plugin
+
+The ODT plugin assigns each external link the style **Internet_20_link** and the style **Visited_20_Internet_20_Link** for visited external links. Internal links will use the style "Local_20_link" and "Visited_20_Local_20_Link". If an internal link is referencing a page that is NOT included in the ODT document then it will be rendered using the external link styles.
