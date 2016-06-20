@@ -34,3 +34,11 @@ The following code:
     $renderer->externallink('https://www.dokuwiki.org/dokuwiki#');
 ```
 generates an external link to the DokuWiki website.
+
+### Simple external link with text
+
+The following code:
+```php
+    $renderer->externallink('https://www.dokuwiki.org/dokuwiki#', 'DokuWiki');
+```
+generates an external link to the DokuWiki website. Instead of the link URL the text "DokuWiki" will be displayed. On hovering the mouse over the text, the lnik URL will be displayed in a tool tip.
