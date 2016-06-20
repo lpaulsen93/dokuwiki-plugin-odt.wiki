@@ -25,3 +25,12 @@ Call this function to insert an windows share link. **$url** gives the URL to li
 
 ### emaillink($address, $name = NULL, $returnonly = false)
 Call this function to insert an e-mail link. **$address** gives the mail address to link to. **$name** gives an alternative text to show instead of the link URL itself. Parameter **$returnonly** is for internal use only in case the function is called by the DokuWiki core/parser and should simply be omitted by plugins.
+
+## Code examples for link functions
+### Simple external link
+
+The following code:
+```php
+    $renderer->externallink('https://www.dokuwiki.org/dokuwiki#');
+```
+generates an external link to the DokuWiki website.
