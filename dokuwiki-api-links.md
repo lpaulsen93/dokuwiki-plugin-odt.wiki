@@ -13,7 +13,7 @@ Internallinks are converted to cross-references to pages inside the ODT document
 
 ---
 
-camelcaselink($link, $returnonly = false)
+### camelcaselink($link, $returnonly = false)
 Inserts a camel case link. This is the same as calling **internallink($link, $link)**.
 
 ---
