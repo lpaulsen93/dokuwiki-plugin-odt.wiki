@@ -61,4 +61,4 @@ generates an e-mail link for the mail address **john_doe@somedomain.com**. Inste
 
 # Link styles used by the ODT plugin
 
-The ODT plugin assigns each external link the style **Internet_20_link** and the style **Visited_20_Internet_20_Link** for visited external links. Internal links will use the style "Local_20_link" and "Visited_20_Local_20_Link". If an internal link is referencing a page that is NOT included in the ODT document then it will be rendered using the external link styles.
+The ODT plugin assigns each external link the style **Internet_20_link** and the style **Visited_20_Internet_20_Link** for visited external links. Internal links will use the style **Local_20_link** and **Visited_20_Local_20_Link**. If an internal link is referencing a page that is NOT included in the ODT document then it will be rendered using the external link styles.
