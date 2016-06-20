@@ -9,6 +9,7 @@ The API can be divided into the following parts:
   * [[Lists|dokuwiki-api-lists]]
   * [[Tables|dokuwiki-api-tables]]
   * [[Images|dokuwiki-api-images]]
+  * [[Links|dokuwiki-api-links]]
   * [[Working with styles|dokuwiki-api-styles]]
 
 :exclamation:This API documentation describes the future API as implemented in the **redesign** branch:exclamation:
