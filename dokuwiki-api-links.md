@@ -41,4 +41,20 @@ The following code:
 ```php
     $renderer->externallink('https://www.dokuwiki.org/dokuwiki#', 'DokuWiki');
 ```
-generates an external link to the DokuWiki website. Instead of the link URL the text "DokuWiki" will be displayed. On hovering the mouse over the text, the lnik URL will be displayed in a tool tip.
+generates an external link to the DokuWiki website. Instead of the link URL the text "DokuWiki" will be displayed. On hovering the mouse over the text, the link URL will be displayed in a tool tip.
+
+### Simple internal link with text
+
+The following code:
+```php
+    $renderer->internallink('start', 'Back to start page.');
+```
+generates an internal link to the page **start**. Instead of the page name the text "Back to start page." will be displayed. If the page is included in the exported ODT document, then the internal link will be converted to a cross-reference. By clicking on it, the user will be forwarded to that page. If the page is not included in the ODT document, then the internal link will be inserted just like an external link.
+
+### E-mail link
+
+The following code:
+```php
+    $renderer->emaillink('john_doe@somedomain.com', 'Send a mail to John.');
+```
+generates an e-mail link for the mail address **john_doe@somedomain.com**. Instead of the mail address the text "Send a mail to John." will be displayed. On clicking on the e-mail link, a mail client will be opened to send a mail to "John".
