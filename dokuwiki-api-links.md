@@ -10,3 +10,10 @@ Call this function to create an internal link. **$id** gives the page id to link
 
 **Note:**
 Internallinks are converted to cross-references to pages inside the ODT document if the page to which is linked to is included in the exported document.
+
+---
+
+camelcaselink($link, $returnonly = false)
+Inserts a camel case link. This is the same as calling **internallink($link, $link)**.
+
+---
