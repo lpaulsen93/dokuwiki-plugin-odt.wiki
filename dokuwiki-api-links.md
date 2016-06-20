@@ -22,5 +22,6 @@ Inserts a camel case link. This is the same as calling **internallink($link, $li
 Call this function to insert an windows share link. **$url** gives the URL to link to. **$name** gives an alternative text to show instead of the link URL itself. Parameter **$returnonly** is for internal use only in case the function is called by the DokuWiki core/parser and should simply be omitted by plugins. **Windows share links are actually rendered as plain text.**
 
 ---
-emaillink($address, $name = NULL, $returnonly = false)
+
+### emaillink($address, $name = NULL, $returnonly = false)
 Call this function to insert an e-mail link. **$address** gives the mail address to link to. **$name** gives an alternative text to show instead of the link URL itself. Parameter **$returnonly** is for internal use only in case the function is called by the DokuWiki core/parser and should simply be omitted by plugins.
