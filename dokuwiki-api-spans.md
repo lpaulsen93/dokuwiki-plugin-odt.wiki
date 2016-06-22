@@ -172,3 +172,19 @@ In such a case the following code:
     $renderer->cdata(' text.');
 ```
 generates "This is red text." with the word **red** having a red text color and a **blue** background-color.
+
+### Easy span creation with generateSpansfromHTMLCode
+### Example 1
+The following code:
+```php
+    $renderer->generateSpansfromHTMLCode('<u><strong>This is bold and underlined text.</strong></u>');
+    $renderer->generateSpansfromHTMLCode('<strong><u>This is bold and underlined text.</strong></u>');
+```
+generates the text "This is bold and underlined text." two times. In both cases the text will be bold and underlined.
+
+### Example 2
+The following code:
+```php
+    $renderer->generateSpansfromHTMLCode('<span style="color:red;background-color:blue;">This is some more text.</span>');
+```
+generates the text "This is some more text." with a red color on a blue background.
