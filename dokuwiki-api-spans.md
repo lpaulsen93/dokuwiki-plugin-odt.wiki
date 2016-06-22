@@ -112,6 +112,11 @@ The function opens a span using **$properties**. **$properties** is supposed to 
 ### _odtSpanClose()
 The function closes a span.
 
+---
+
+### generateSpansfromHTMLCode($HTMLCode)
+The function will add the content in **$HTMLCode** and at the same time converts all HTML spans found in **$HTMLCode** to ODT spans. This is a standalone function, DO NOT call _odtSpanClose() for it.
+
 ## Code examples for advanced span functions
 ### Creating colored text with _odtSpanOpenUseProperties
 
