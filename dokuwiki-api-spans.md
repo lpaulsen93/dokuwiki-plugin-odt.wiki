@@ -188,3 +188,10 @@ The following code:
     $renderer->generateSpansfromHTMLCode('<span style="color:red;background-color:blue;">This is some more text.</span>');
 ```
 generates the text "This is some more text." with a red color on a blue background.
+
+### Example 3
+The following code:
+```php
+    $renderer->generateSpansfromHTMLCode('<strong>This is <div>bold</div> text.</strong>');
+```
+generates the text **"This is <div>bold</div> text."**.
