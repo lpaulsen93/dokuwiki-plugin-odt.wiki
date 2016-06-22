@@ -194,4 +194,4 @@ The following code:
 ```php
     $renderer->generateSpansfromHTMLCode('<strong>This is <div>bold</div> text.</strong>');
 ```
-generates the text **"This is <div>bold</div> text."**.
+generates the text ```This is <div>bold</div> text."```.
