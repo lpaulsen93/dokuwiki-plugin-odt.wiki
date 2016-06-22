@@ -194,4 +194,4 @@ The following code:
 ```php
     $renderer->generateSpansfromHTMLCode('<strong>This is <div>bold</div> text.</strong>');
 ```
-generates the text **```This is <div>bold</div> text."```**.
+generates the text **```This is <div>bold</div> text."```**. The **div** element is not a span and will be converted to plain text to prevent the document from being broken. Unbalanced span tags will also be converted to plain text.
