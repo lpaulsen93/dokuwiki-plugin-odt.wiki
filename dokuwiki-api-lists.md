@@ -60,7 +60,7 @@ The following code:
 
     $renderer->listu_close();
 ```
-generates an unordered list similar to this (the look differs):
+generates an unordered list similar to this (the look differs, just notice the structure of the list):
 
   * Item 1
   * Item 2
@@ -92,7 +92,7 @@ The following code:
 
     $renderer->listo_close();
 ```
-generates an ordered list similar to this (the look differs):
+generates an ordered list similar to this (the look differs, just notice the structure of the list):
 
   1. Item 1
   1. Item 2
@@ -150,7 +150,7 @@ The following code:
 
     $renderer->listo_close();
 ```
-generates an ordered list similar to this (the look differs):
+generates an ordered list similar to this (the look differs, just notice the structure of the list):
 
   1. Item 1
     1. Item 1.1
@@ -158,3 +158,4 @@ generates an ordered list similar to this (the look differs):
   1. Item 2
   1. Item 3
 
+Please notice that to create the list items 1.1 and 1.2 a complete nested list is required. It needs to be inserted between the call to **$renderer->cdata()** and **$renderer->listcontent_close();** of the parent list item.
