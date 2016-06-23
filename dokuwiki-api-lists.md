@@ -60,8 +60,40 @@ The following code:
 
     $renderer->listu_close();
 ```
-generates an unordered list similar to this:
+generates an unordered list similar to this (the look differs):
 
   * Item 1
   * Item 2
   * Item 3
+
+### Simple ordered list
+
+The following code:
+```php
+    $renderer->listo_open();
+
+    $renderer->listitem_open(1);
+    $renderer->listcontent_open();
+    $renderer->cdata('Item 1');
+    $renderer->listcontent_close();
+    $renderer->listitem_close(1);
+
+    $renderer->listitem_open(1);
+    $renderer->listcontent_open();
+    $renderer->cdata('Item 2');
+    $renderer->listcontent_close();
+    $renderer->listitem_close(1);
+
+    $renderer->listitem_open(1);
+    $renderer->listcontent_open();
+    $renderer->cdata('Item 3');
+    $renderer->listcontent_close();
+    $renderer->listitem_close(1);
+
+    $renderer->listo_close();
+```
+generates an unordered list similar to this (the look differs):
+
+  1. Item 1
+  1. Item 2
+  1. Item 3
