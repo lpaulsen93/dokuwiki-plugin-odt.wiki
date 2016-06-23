@@ -92,7 +92,7 @@ The following code:
 
     $renderer->listo_close();
 ```
-generates an unordered list similar to this (the look differs):
+generates an ordered list similar to this (the look differs):
 
   1. Item 1
   1. Item 2
