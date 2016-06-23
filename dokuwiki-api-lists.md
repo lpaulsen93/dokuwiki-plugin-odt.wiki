@@ -101,4 +101,5 @@ generates an ordered list similar to this (the look differs):
 So the only difference between an ordered and an unordered list are the functions called for opening and closing of the list:
 - listo_open, listo_close
 - listu_open, listu_close
+
 The functions for opening and closing of list items and content are the same for ordered and unordered lists.
