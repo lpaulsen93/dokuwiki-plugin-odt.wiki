@@ -44,19 +44,19 @@ The following code:
     $renderer->listcontent_open();
     $renderer->cdata('Item 1');
     $renderer->listcontent_close();
-    $renderer->listitem_close(1);
+    $renderer->listitem_close();
 
     $renderer->listitem_open(1);
     $renderer->listcontent_open();
     $renderer->cdata('Item 2');
     $renderer->listcontent_close();
-    $renderer->listitem_close(1);
+    $renderer->listitem_close();
 
     $renderer->listitem_open(1);
     $renderer->listcontent_open();
     $renderer->cdata('Item 3');
     $renderer->listcontent_close();
-    $renderer->listitem_close(1);
+    $renderer->listitem_close();
 
     $renderer->listu_close();
 ```
@@ -76,19 +76,19 @@ The following code:
     $renderer->listcontent_open();
     $renderer->cdata('Item 1');
     $renderer->listcontent_close();
-    $renderer->listitem_close(1);
+    $renderer->listitem_close();
 
     $renderer->listitem_open(1);
     $renderer->listcontent_open();
     $renderer->cdata('Item 2');
     $renderer->listcontent_close();
-    $renderer->listitem_close(1);
+    $renderer->listitem_close();
 
     $renderer->listitem_open(1);
     $renderer->listcontent_open();
     $renderer->cdata('Item 3');
     $renderer->listcontent_close();
-    $renderer->listitem_close(1);
+    $renderer->listitem_close();
 
     $renderer->listo_close();
 ```
