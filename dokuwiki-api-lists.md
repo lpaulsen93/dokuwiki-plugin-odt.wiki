@@ -103,3 +103,58 @@ So the only difference between an ordered and an unordered list are the function
 - listu_open, listu_close
 
 The functions for opening and closing of list items and content are the same for ordered and unordered lists.
+
+### Nested ordered list
+
+The following code:
+```php
+    $renderer->listo_open();
+
+    // Opening list item 1
+    $renderer->listitem_open(1);
+    $renderer->listcontent_open();
+    $renderer->cdata('Item 1');
+
+    // Nested list
+    $renderer->listo_open();
+
+    $renderer->listitem_open(2);
+    $renderer->listcontent_open();
+    $renderer->cdata('Item 1.1');
+    $renderer->listcontent_close();
+    $renderer->listitem_close(1);
+
+    $renderer->listitem_open(2);
+    $renderer->listcontent_open();
+    $renderer->cdata('Item 1.2');
+    $renderer->listcontent_close();
+    $renderer->listitem_close();
+
+    $renderer->listo_close();
+
+    // This is the closeing of list item 1!
+    $renderer->listcontent_close();
+    $renderer->listitem_close();
+
+    $renderer->listitem_open(1);
+    $renderer->listcontent_open();
+    $renderer->cdata('Item 2');
+    $renderer->listcontent_close();
+    $renderer->listitem_close();
+
+    $renderer->listitem_open(1);
+    $renderer->listcontent_open();
+    $renderer->cdata('Item 3');
+    $renderer->listcontent_close();
+    $renderer->listitem_close();
+
+    $renderer->listo_close();
+```
+generates an ordered list similar to this (the look differs):
+
+  1. Item 1
+    1. Item 1.1
+    1. Item 1.2
+  1. Item 2
+  1. Item 3
+
