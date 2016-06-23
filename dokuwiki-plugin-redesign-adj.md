@@ -26,7 +26,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | -------------- | --------------------------- | ------------- | ----------------------------------------- |
 | Changemarks    |  :ballot_box_with_check: see [PR][1] | LarsDW223 | Unfortunately backwards compatibility to previous ODT plugin versions will be broken but some code duplication could be removed and the code is smaller (no helper required any more). |
 | Chem           | :ballot_box_with_check: see [PR][5] | LarsDW223     |                                           |
-| Color          | :question: To check         |               |                                           |
+| Color          | :ballot_box_with_check: see [PR][5] | LarsDW223     |                                           |
 | Columns        | :question: To check         |               |                                           |
 | Comment        | :question: To check         |               |                                           |
 | Definitionlist | :question: To check         |               |                                           |
@@ -57,3 +57,4 @@ The **Remarks** column can be used to give some more  detailed information about
 [3]: https://github.com/ssahara/dw-plugin-exttable/pull/11
 [4]: https://github.com/LMS235/dokuwiki-plugin-sapnotelink/commit/5ecbbf5d00224a27784cf75e88f695cf5a29b69e
 [5]: https://github.com/iobataya/dokuwiki-plugin-chem/pull/2
+[6]: https://github.com/leeyc0/dokuwiki_plugin_color/pull/2
