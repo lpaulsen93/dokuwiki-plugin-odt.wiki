@@ -115,22 +115,22 @@ The following code:
     $renderer->listcontent_open();
     $renderer->cdata('Item 1');
 
-    // Nested list
-    $renderer->listo_open();
+        // Nested list
+        $renderer->listo_open();
 
-    $renderer->listitem_open(2);
-    $renderer->listcontent_open();
-    $renderer->cdata('Item 1.1');
-    $renderer->listcontent_close();
-    $renderer->listitem_close(1);
+        $renderer->listitem_open(2);
+        $renderer->listcontent_open();
+        $renderer->cdata('Item 1.1');
+        $renderer->listcontent_close();
+        $renderer->listitem_close(1);
 
-    $renderer->listitem_open(2);
-    $renderer->listcontent_open();
-    $renderer->cdata('Item 1.2');
-    $renderer->listcontent_close();
-    $renderer->listitem_close();
+        $renderer->listitem_open(2);
+        $renderer->listcontent_open();
+        $renderer->cdata('Item 1.2');
+        $renderer->listcontent_close();
+        $renderer->listitem_close();
 
-    $renderer->listo_close();
+        $renderer->listo_close();
 
     // This is the closeing of list item 1!
     $renderer->listcontent_close();
