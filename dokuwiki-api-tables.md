@@ -10,3 +10,12 @@ The function opens a table. **$maxcols** specifies the number of columns. Parame
 The function closes a table. Parameter **$pos** is unused.
 
 ---
+
+### tablerow_open()
+The function opens a new table row.
+
+### tablerow_close()
+The function closes a table row.
+
+---
+
