@@ -60,7 +60,7 @@ The following code:
     $renderer->tablecell_close();
     $renderer->tablerow_close(1);
 
-    $renderer->table_close(2);
+    $renderer->table_close();
 ```
 generates a table with 2 columns and 2 rows.
 
@@ -88,7 +88,7 @@ The following code:
     $renderer->tablecell_close();
     $renderer->tablerow_close(1);
 
-    $renderer->table_close(2);
+    $renderer->table_close();
 ```
 also generates a table with 2 columns and 2 rows but the first row is the table header.
 
@@ -122,6 +122,6 @@ The following code:
     $renderer->tablecell_close();
     $renderer->tablerow_close(1);
 
-    $renderer->table_close(2);
+    $renderer->table_close();
 ```
 also generates a table with 3 columns and 2 rows. Please notice the opening of the table: **$renderer->table_open(2);**. The table was opened declaring only **2** columns but all 3 columns are rendered beautifully. **This will not work with older versions of the ODT plugin.**
