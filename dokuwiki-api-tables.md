@@ -62,7 +62,7 @@ The following code:
 
     $renderer->table_close(2);
 ```
-generates a tables with 2 columns and 2 rows.
+generates a table with 2 columns and 2 rows.
 
 ### Simple table with a header
 
@@ -90,4 +90,4 @@ The following code:
 
     $renderer->table_close(2);
 ```
-generates a tables with 2 columns and 2 rows.
+also generates a table with 2 columns and 2 rows but the first row is the table header.
