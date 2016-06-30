@@ -63,3 +63,31 @@ The following code:
     $renderer->table_close(2);
 ```
 generates a tables with 2 columns and 2 rows.
+
+### Simple table with a header
+
+The following code:
+```php
+    $renderer->table_open(2);
+
+    $renderer->tablerow_open(1);
+    $renderer->tableheader_open();
+    $renderer->cdata('Header cell 1/1');
+    $renderer->tableheader_close();
+    $renderer->tableheader_open();
+    $renderer->cdata('Header cell 1/2');
+    $renderer->tableheader_close();
+    $renderer->tablerow_close(1);
+
+    $renderer->tablerow_open(1);
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 2/1');
+    $renderer->tablecell_close();
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 2/2');
+    $renderer->tablecell_close();
+    $renderer->tablerow_close(1);
+
+    $renderer->table_close(2);
+```
+generates a tables with 2 columns and 2 rows.
