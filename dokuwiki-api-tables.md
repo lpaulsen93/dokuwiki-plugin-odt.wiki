@@ -19,3 +19,11 @@ The function closes a table row.
 
 ---
 
+### tableheader_open($colspan = 1, $align = "left", $rowspan = 1)
+The function opens a new table header cell. The cell will span **$colspan** columns and **$rowspan** rows. The content in the cell will be aligned according to **$align** ('left', 'center' or 'right').
+
+### tableheader_close()
+The function closes a table header cell.
+
+---
+
