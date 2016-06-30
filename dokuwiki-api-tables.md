@@ -35,3 +35,31 @@ The function closes a table header cell.
 
 ---
 
+## Code examples for simple table functions
+### Simple table with 2 columns
+
+The following code:
+```php
+    $renderer->table_open(2);
+
+    $renderer->tablerow_open(1);
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 1/1');
+    $renderer->tablecell_close();
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 1/2');
+    $renderer->tablecell_close();
+    $renderer->tablerow_close(1);
+
+    $renderer->tablerow_open(1);
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 2/1');
+    $renderer->tablecell_close();
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 2/2');
+    $renderer->tablecell_close();
+    $renderer->tablerow_close(1);
+
+    $renderer->table_close(2);
+```
+generates a tables with 2 columns and 2 rows.
