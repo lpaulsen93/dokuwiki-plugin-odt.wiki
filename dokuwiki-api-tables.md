@@ -27,3 +27,11 @@ The function closes a table header cell.
 
 ---
 
+### tablecell_open($colspan = 1, $align = "left", $rowspan = 1)
+The function opens a new table cell. The cell will span **$colspan** columns and **$rowspan** rows. The content in the cell will be aligned according to **$align** ('left', 'center' or 'right').
+
+### tablecell_close()
+The function closes a table header cell.
+
+---
+
