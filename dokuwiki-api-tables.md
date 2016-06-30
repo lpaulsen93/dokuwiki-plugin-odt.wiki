@@ -124,4 +124,32 @@ The following code:
 
     $renderer->table_close();
 ```
-also generates a table with 3 columns and 2 rows. Please notice the opening of the table: **$renderer->table_open(2);**. The table was opened declaring only **2** columns but all 3 columns are rendered beautifully. **This will not work with older versions of the ODT plugin.**
+generates a table with 3 columns and 2 rows. Please notice the opening of the table: **$renderer->table_open(2);**. The table was opened declaring only **2** columns but all 3 columns are rendered beautifully. **This will not work with older versions of the ODT plugin.**
+
+### To few columns
+
+The following code:
+```php
+    $renderer->table_open(3);
+
+    $renderer->tablerow_open(1);
+    $renderer->tableheader_open();
+    $renderer->cdata('Header cell 1/1');
+    $renderer->tableheader_close();
+    $renderer->tableheader_open();
+    $renderer->cdata('Header cell 1/2');
+    $renderer->tableheader_close();
+    $renderer->tablerow_close(1);
+
+    $renderer->tablerow_open(1);
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 2/1');
+    $renderer->tablecell_close();
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 2/2');
+    $renderer->tablecell_close();
+    $renderer->tablerow_close(1);
+
+    $renderer->table_close();
+```
+generates a table with 3 columns and 2 rows. Please notice the opening of the table: **$renderer->table_open(3);**. The table was opened declaring **3** columns but only **2** are filled with content. The 2 columns will be displayed but will only span 2/3 of the total page width.
