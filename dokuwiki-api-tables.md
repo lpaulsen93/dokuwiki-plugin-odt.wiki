@@ -91,3 +91,37 @@ The following code:
     $renderer->table_close(2);
 ```
 also generates a table with 2 columns and 2 rows but the first row is the table header.
+
+### To many columns
+
+The following code:
+```php
+    $renderer->table_open(2);
+
+    $renderer->tablerow_open(1);
+    $renderer->tableheader_open();
+    $renderer->cdata('Header cell 1/1');
+    $renderer->tableheader_close();
+    $renderer->tableheader_open();
+    $renderer->cdata('Header cell 1/2');
+    $renderer->tableheader_close();
+    $renderer->tableheader_open();
+    $renderer->cdata('Header cell 1/3');
+    $renderer->tableheader_close();
+    $renderer->tablerow_close(1);
+
+    $renderer->tablerow_open(1);
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 2/1');
+    $renderer->tablecell_close();
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 2/2');
+    $renderer->tablecell_close();
+    $renderer->tablecell_open();
+    $renderer->cdata('Cell 2/3');
+    $renderer->tablecell_close();
+    $renderer->tablerow_close(1);
+
+    $renderer->table_close(2);
+```
+also generates a table with 3 columns and 2 rows. Please notice the opening of the table: **$renderer->table_open(2);**. The table was opened declaring only **2** columns but all 3 columns are rendered beautifully. **This will not work with older versions of the ODT plugin.**
