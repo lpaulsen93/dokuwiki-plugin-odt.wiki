@@ -17,3 +17,9 @@ Calling this function will disable link creation until it is enabled again by ca
 
 ### enable_links()
 Calling this function (re-)enables link creation.
+
+### footnote_open()
+The function starts/opens a footnote.
+
+### footnote_close()
+The function ends/closes a footnote.
