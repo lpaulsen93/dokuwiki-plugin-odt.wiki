@@ -23,3 +23,6 @@ The function starts/opens a footnote.
 
 ### footnote_close()
 The function ends/closes a footnote.
+
+### smiley ()
+The function inserts a smiley image corresponding to the content of **$smiley**.
