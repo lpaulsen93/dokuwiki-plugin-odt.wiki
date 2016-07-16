@@ -7,4 +7,4 @@ The function inserts a line break.
 The function inserts a manual page break.
 
 ### hr()
-The function inserts a horizontal rule.
+The function inserts a horizontal line.
