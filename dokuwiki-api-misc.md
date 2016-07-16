@@ -1,5 +1,8 @@
 This section describes miscellaneous functions of the API:
 
+### header($text, $level, $pos)
+The function creates a header with level **$level** containing the text **$text**. The parameter **$pos** is unused.
+
 ### linebreak()
 The function inserts a line break.
 
