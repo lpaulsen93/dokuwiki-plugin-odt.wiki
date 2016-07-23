@@ -26,7 +26,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | -------------- | --------------------------- | ------------- | ----------------------------------------- |
 | Changemarks    |  :ballot_box_with_check: see [PR][1] | LarsDW223 | Unfortunately backwards compatibility to previous ODT plugin versions will be broken but some code duplication could be removed and the code is smaller (no helper required any more). |
 | Chem           | :ballot_box_with_check: see [PR][5] | LarsDW223     |  PR has been merged but not released yet.                                         |
-| Color          | :ballot_box_with_check: see [PR][6] | LarsDW223     |                                           |
+| Color          | :white_check_mark: see [PR][6] | LarsDW223     |                                           |
 | Columns        | :question: To check         |               |                                           |
 | Comment        | :question: To check         |               |                                           |
 | Definitionlist | :question: To check         |               |                                           |
