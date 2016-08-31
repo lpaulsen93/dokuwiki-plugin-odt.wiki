@@ -46,8 +46,8 @@ The **Remarks** column can be used to give some more  detailed information about
 | Pagebreak      | :ok: Still works            |               | No action required.                       |
 | Sapnotelink    | :white_check_mark: see [Commit][4] | LMS235              | Add Support for old and new version                                          |
 | Stars2         | :question: To check          |               |                                           |
-| Typography     | :question: To check          |               |                                           |
-| Wrap           | :ballot_box_with_check: see [PR][5] | LarsDW223  |                                           |
+| Typography     | :ballot_box_with_check: see [PR][8] | LarsDW223  |                                           |
+| Wrap           | :ballot_box_with_check: see [PR][7] | LarsDW223  |                                           |
 | Switchpanel    | :ok: Still works             |               | No action required.                       |
 | Var            | :ok: Still works             |               | No action required.                       |
 
@@ -59,3 +59,4 @@ The **Remarks** column can be used to give some more  detailed information about
 [5]: https://github.com/iobataya/dokuwiki-plugin-chem/pull/2
 [6]: https://github.com/leeyc0/dokuwiki_plugin_color/pull/2
 [7]: https://github.com/selfthinker/dokuwiki_plugin_wrap/pull/142
+[8]: https://github.com/ssahara/dw-plugin-typography/pull/12
