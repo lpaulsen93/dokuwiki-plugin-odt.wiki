@@ -37,7 +37,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Filelist       | :boom: Needs Adjustment      |               |                                           |
 | Geotag         | :question: To check         |               |                                           |
 | Include        | :question: To check         |               |                                           |
-| Keyboard       | :question: To check         |               |                                           |
+| Keyboard       | :ballot_box_with_check: see [PR][5] | LarsDW223 | PR has been merged but not released       |
 | LaTex          | :question: To check         |               |                                           |
 | Math2          | :question: To check          |               |                                           |
 | Mimetex        | :ok: Still works             |               | No action required.                       |
@@ -60,3 +60,4 @@ The **Remarks** column can be used to give some more  detailed information about
 [6]: https://github.com/leeyc0/dokuwiki_plugin_color/pull/2
 [7]: https://github.com/selfthinker/dokuwiki_plugin_wrap/pull/142
 [8]: https://github.com/ssahara/dw-plugin-typography/pull/12
+[9]: https://github.com/dokufreaks/plugin-keyboard/pull/14
