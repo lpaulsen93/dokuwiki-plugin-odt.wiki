@@ -28,7 +28,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Chem           | :ballot_box_with_check: see [PR][5] | LarsDW223     |  PR has been merged but not released yet.                                         |
 | Color          | :white_check_mark: see [PR][6] | LarsDW223     |                                           |
 | Columns        | :question: To check         |               |                                           |
-| Comment        | :question: To check         |               |                                           |
+| Comment        | :ok: Still works            |               |  No action required.                      |
 | Definitionlist | :question: To check         |               |                                           |
 | DivAlign2      | :question: To check        |               |                                           |
 | Emphasis       | :white_check_mark: see [PR][2]| LarsDW223    |                                   |
