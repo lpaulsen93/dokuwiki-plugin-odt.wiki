@@ -39,7 +39,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Include        | :ok: Still works             |               |  No action required.                      |
 | Keyboard       | :ballot_box_with_check: see [PR][5] | LarsDW223 | PR has been merged but not released    |
 | LaTex          | :question: To check          |               |                                           |
-| Math2/Mathpublish | :ok: Still works      | LarsDW223 | My original PR from 2015 implementing ODT support has not been merged yet so this will stay as it is for now. No ODT support - no action required. |
+| Math2/Mathpublish | :x: Still NOT works    | LarsDW223 | My original PR from 2015 implementing ODT support has not been merged yet so this will stay as it is for now. No ODT support - no action required. |
 | Mimetex        | :ok: Still works             |               | No action required.                       |
 | Note           | :question: To check          |               |                                           |
 | Nspages        | :question: To check        |               |                                           |
