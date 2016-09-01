@@ -29,7 +29,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Color          | :white_check_mark: see [PR][6] | LarsDW223     |                                           |
 | Columns        | :question: To check         |               |                                           |
 | Comment        | :ok: Still works            |               |  No action required.                      |
-| Definitionlist | :question: To check         |               |                                           |
+| Definitionlist | :boom: **Needs Adjustment** |               |                                           |
 | DivAlign2      | :question: To check        |               |                                           |
 | Emphasis       | :white_check_mark: see [PR][2]| LarsDW223    |                                   |
 | Exttab3        | :white_check_mark: Done  see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
