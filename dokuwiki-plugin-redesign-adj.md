@@ -35,10 +35,10 @@ The **Remarks** column can be used to give some more  detailed information about
 | Exttab3        | :white_check_mark: Done  see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
 | Fields         | :question: To check          |               |                                           |
 | Filelist       | :boom: Needs Adjustment      |               |                                           |
-| Geotag         | :question: To check         |               |                                           |
-| Include        | :question: To check         |               |                                           |
-| Keyboard       | :ballot_box_with_check: see [PR][5] | LarsDW223 | PR has been merged but not released       |
-| LaTex          | :question: To check         |               |                                           |
+| Geotag         | :question: To check          |               |                                           |
+| Include        | :ok: Still works             |               |  No action required.                      |
+| Keyboard       | :ballot_box_with_check: see [PR][5] | LarsDW223 | PR has been merged but not released    |
+| LaTex          | :question: To check          |               |                                           |
 | Math2          | :question: To check          |               |                                           |
 | Mimetex        | :ok: Still works             |               | No action required.                       |
 | Note           | :question: To check          |               |                                           |
