@@ -49,7 +49,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Typography     | :ballot_box_with_check: see [PR][8] | LarsDW223  |                                           |
 | Wrap           | :ballot_box_with_check: see [PR][7] | LarsDW223  |                                           |
 | Switchpanel    | :ok: Still works             |               | No action required.                       |
-| Var            | :ok: Still works             |               | No action required.                       |
+| Var            | :ok: Still works ________________________ |               | No action required.                       |
 
 
 [1]: https://github.com/dokufreaks/plugin-changemarks/pull/5
