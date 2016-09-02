@@ -32,10 +32,10 @@ The **Remarks** column can be used to give some more  detailed information about
 | Definitionlist | :boom: **Needs Adjustment** |               |                                           |
 | DivAlign2      | :question: To check        |               |                                           |
 | Emphasis       | :white_check_mark: see [PR][2]| LarsDW223    |                                   |
-| Exttab3        | :white_check_mark: Done  see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
+| Exttab3        | :white_check_mark: Done see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
 | Fields         | :question: To check          |               |                                           |
 | Filelist       | :ballot_box_with_check: see [PR][11] | LarsDW223 |   PR has been merged but not released     |
-| Geotag         | :ballot_box_with_check: see [PR][10] | LarsDW223 |                                           |
+| Geotag         | :white_check_mark: Done see [PR][10] | LarsDW223 |                                           |
 | Include        | :ok: Still works             |               |  No action required.                      |
 | Keyboard       | :ballot_box_with_check: see [PR][5] | LarsDW223 | PR has been merged but not released    |
 | LaTex          | :question: To check          |               |                                           |
