@@ -27,7 +27,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Changemarks    |  :ballot_box_with_check: see [PR][1] | LarsDW223 | Unfortunately backwards compatibility to previous ODT plugin versions will be broken but some code duplication could be removed and the code is smaller (no helper required any more). |
 | Chem           | :ballot_box_with_check: see [PR][5] | LarsDW223     |  PR has been merged but not released yet.                                         |
 | Color          | :white_check_mark: see [PR][6] | LarsDW223     |                                           |
-| Columns        | :question: To check         |               |                                           |
+| Columns        | :ballot_box_with_check: see [PR][5] | LarsDW223 | PR pending.                                          |
 | Comment        | :ok: Still works            |               |  No action required.                      |
 | Definitionlist | :boom: **Needs Adjustment** |               |                                           |
 | DivAlign2      | :question: To check        |               |                                           |
@@ -63,3 +63,4 @@ The **Remarks** column can be used to give some more  detailed information about
 [9]: https://github.com/dokufreaks/plugin-keyboard/pull/14
 [10]: https://github.com/mprins/dokuwiki-plugin-geotag/pull/8
 [11]: https://github.com/dokufreaks/plugin-filelist/pull/26
+[12]: https://github.com/dwp-forge/columns/pull/4
