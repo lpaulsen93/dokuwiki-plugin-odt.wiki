@@ -38,7 +38,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Geotag         | :white_check_mark: Done see [PR][10] | LarsDW223 |                                           |
 | Include        | :ok: Still works             |               |  No action required.                      |
 | Keyboard       | :ballot_box_with_check: see [PR][5] | LarsDW223 | PR has been merged but not released    |
-| LaTex          | :question: To check          |               |                                           |
+| LaTex          | :ballot_box_with_check: see [PR][13] | LarsDW223 |                                           |
 | Math2/Mathpublish | :ok: Still works          | LarsDW223     | No action required. |
 | Mimetex        | :ok: Still works             |               | No action required.                       |
 | Note           | :boom: **Needs Adjustment**  |               |                                           |
@@ -64,3 +64,4 @@ The **Remarks** column can be used to give some more  detailed information about
 [10]: https://github.com/mprins/dokuwiki-plugin-geotag/pull/8
 [11]: https://github.com/dokufreaks/plugin-filelist/pull/26
 [12]: https://github.com/dwp-forge/columns/pull/4
+[13]: https://github.com/marklundeberg/dokuwiki-plugin-latex/pull/7
