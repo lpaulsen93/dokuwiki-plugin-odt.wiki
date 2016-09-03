@@ -30,7 +30,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Columns        | :ballot_box_with_check: see [PR][12] | LarsDW223 | PR pending.                                          |
 | Comment        | :ok: Still works            |               |  No action required.                      |
 | Definitionlist | :boom: **Needs Adjustment** |               |                                           |
-| DivAlign2      | :question: To check        |               |                                           |
+| DivAlign2      | :boom: **Needs Adjustment** |               |                                           |
 | Emphasis       | :white_check_mark: see [PR][2]| LarsDW223    |                                   |
 | Exttab3        | :white_check_mark: Done see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
 | Fields         | :question: To check          |               |                                           |
