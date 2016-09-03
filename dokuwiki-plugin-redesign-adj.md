@@ -41,7 +41,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | LaTex          | :question: To check          |               |                                           |
 | Math2/Mathpublish | :ok: Still works          | LarsDW223     | No action required. |
 | Mimetex        | :ok: Still works             |               | No action required.                       |
-| Note           | :question: To check          |               |                                           |
+| Note           | :boom: **Needs Adjustment**  |               |                                           |
 | Nspages        | :ok: Still works             |               | No action required.                       |
 | Pagebreak      | :ok: Still works             |               | No action required.                       |
 | Sapnotelink    | :white_check_mark: see [Commit][4] | LMS235              | Add Support for old and new version                                          |
