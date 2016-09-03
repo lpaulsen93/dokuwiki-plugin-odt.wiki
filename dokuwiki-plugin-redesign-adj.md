@@ -42,8 +42,8 @@ The **Remarks** column can be used to give some more  detailed information about
 | Math2/Mathpublish | :ok: Still works          | LarsDW223     | No action required. |
 | Mimetex        | :ok: Still works             |               | No action required.                       |
 | Note           | :question: To check          |               |                                           |
-| Nspages        | :question: To check        |               |                                           |
-| Pagebreak      | :ok: Still works            |               | No action required.                       |
+| Nspages        | :ok: Still works             |               | No action required.                       |
+| Pagebreak      | :ok: Still works             |               | No action required.                       |
 | Sapnotelink    | :white_check_mark: see [Commit][4] | LMS235              | Add Support for old and new version                                          |
 | Stars2         | :ok: Still works          |               | No action required.                 |
 | Typography     | :white_check_mark: Done see [PR][8] | LarsDW223  |                                           |
