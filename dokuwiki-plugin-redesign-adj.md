@@ -29,7 +29,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Color          | :white_check_mark: see [PR][6] | LarsDW223     |                                           |
 | Columns        | :ballot_box_with_check: see [PR][12] | LarsDW223 | PR pending.                                          |
 | Comment        | :ok: Still works            |               |  No action required.                      |
-| Definitionlist | :ballot_box_with_check: see [PR][14] | LarsDW223 | Pull-request pending.      |
+| Definitionlist | :ballot_box_with_check: see [PR][16] | LarsDW223 | Pull-request pending.      |
 | DivAlign2      | :boom: **Needs Adjustment** | LarsDW223 | I adjusted the code but can not contribute it as I do not know where the project is hosted. I am actually trying to get in contact with the maintainer. |
 | Emphasis       | :white_check_mark: see [PR][2]| LarsDW223    |                                   |
 | Exttab3        | :white_check_mark: Done see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
