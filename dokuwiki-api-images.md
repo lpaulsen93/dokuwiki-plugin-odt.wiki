@@ -13,6 +13,15 @@ The function returns the size of image **$src** as an array($width, $height). **
 ### _addStringAsSVGImage($string, $width = NULL, $height = NULL, $align = NULL, $title = NULL, $style = NULL)
 The function adds the content of **$string** as an SVG image to the document. **$width** and **$height** can be used to specify in which size the image shall be displayed. If omitted the image will be displayed in full size. **$align** gives the alignment to use and can have the values 'left', 'center' and 'right'. **$title** specifies the title for the picture. **$style** can be used to give an alternative **draw:style-name** for the image but is usually omitted. If given the value in **$align** will have no effect.
 
+---
+
+### _odtAddImageUseProperties($src, array $properties, $returnonly = false)
+The function adds an image with path **$src** to the document just like _odtAddImage() does but lets you pass the parameters in array **$properties**. The following parameters in $properties are supported ($properties [key]=value):
+* width and height
+* title
+* background-color
+* margin-left, margin-right, margin-top, margin-bottom
+
 ## Code examples
 ### Add an image in full size
 
