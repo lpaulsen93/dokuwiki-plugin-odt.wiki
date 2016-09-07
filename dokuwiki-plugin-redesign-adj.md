@@ -27,7 +27,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Changemarks    |  :ballot_box_with_check: see [PR][1] | LarsDW223 | Unfortunately backwards compatibility to previous ODT plugin versions will be broken but some code duplication could be removed and the code is smaller (no helper required any more). |
 | Chem           | :ballot_box_with_check: see [PR][5] | LarsDW223     |  PR has been merged but not released yet.                                         |
 | Color          | :white_check_mark: see [PR][6] | LarsDW223     |                                           |
-| Columns        | :ballot_box_with_check: see [PR][12] | LarsDW223 | PR pending.                                          |
+| Columns        | :white_check_mark: Done see [PR][12] | LarsDW223 |                                    |
 | Comment        | :ok: Still works            |               |  No action required.                      |
 | Definitionlist | :ballot_box_with_check: see [PR][16] | LarsDW223 | Pull-request pending.      |
 | DivAlign2      | :boom: **Needs Adjustment** | LarsDW223 | I adjusted the code but can not contribute it as I do not know where the project is hosted. I am actually trying to get in contact with the maintainer. |
