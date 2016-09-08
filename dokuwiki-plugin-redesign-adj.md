@@ -30,7 +30,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Columns        | :white_check_mark: Done see [PR][12] | LarsDW223 |                                    |
 | Comment        | :ok: Still works            |               |  No action required.                      |
 | Definitionlist | :ballot_box_with_check: see [PR][16] | LarsDW223 | Pull-request pending.      |
-| DivAlign2      | :boom: **Needs Adjustment** | LarsDW223 | I adjusted the code but can not contribute it as I do not know where the project is hosted. I am actually trying to get in contact with the maintainer. |
+| DivAlign2      | :ballot_box_with_check: see [PR][17] | LarsDW223 | Pull-request pending.      |
 | Emphasis       | :white_check_mark: see [PR][2]| LarsDW223    |                                   |
 | Exttab3        | :white_check_mark: Done see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
 | Fields         | :ballot_box_with_check: see [PR][14] | LarsDW223 |   Merge-request pending.                  |
@@ -68,3 +68,4 @@ The **Remarks** column can be used to give some more  detailed information about
 [14]: https://gitlab.com/abompard/dokuwiki-fields/merge_requests/1
 [15]: https://github.com/abompard/dokuwiki_note/pull/1
 [16]: https://github.com/samwilson/dokuwiki-plugin-definitionlist/pull/9
+[17]: https://github.com/lmachucab/dw-plugin-divalign2/pull/2
