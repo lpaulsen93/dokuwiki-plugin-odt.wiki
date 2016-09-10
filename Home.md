@@ -14,11 +14,11 @@ Please follow the links below:
   * some info on [[manipulating ODT files|Manipulate-ODT-file]]
 
 
-# Adjusting to the redesign branch
+# Adjusting to the re-design
 
-:exclamation: This API documentation describes the redesign branch. :exclamation:
+:exclamation: This API documentation describes the master branch. :exclamation:
 
-Many DokuWiki plugins might have to be adjusted to work with the redesign branch. Here are some links to the adjustment process:
+Many DokuWiki plugins might have to be adjusted to work with the re-design code/API. Here are some links to the adjustment process:
 
   * The [[Plugins list|dokuwiki-plugin-redesign-adj]] page shows all known plugins with ODT support and their current state regarding the adjustment process
   * The [[How-To-Adjust|dokuwiki-redesign-adj-howto]] page gives some hints and tips about how the adjustment is done
