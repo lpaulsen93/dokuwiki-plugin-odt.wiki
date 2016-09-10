@@ -33,12 +33,12 @@ The **Remarks** column can be used to give some more  detailed information about
 | DivAlign2      | :ballot_box_with_check: see [PR][17] | LarsDW223 | Pull-request pending.      |
 | Emphasis       | :white_check_mark: see [PR][2]| LarsDW223    |                                   |
 | Exttab3        | :white_check_mark: Done see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
-| Fields         | :ballot_box_with_check: see [PR][14] | LarsDW223 |   Merge-request pending.                  |
-| Filelist       | :ballot_box_with_check: see [PR][11] | LarsDW223 |   PR has been merged but not released     |
-| Geotag         | :white_check_mark: Done see [PR][10] | LarsDW223 |                                           |
+| Fields         | :ballot_box_with_check: see [PR][14] | LarsDW223 |   Merge-request pending.              |
+| Filelist       | :white_check_mark: Done see [PR][11] | LarsDW223 |                                       |
+| Geotag         | :white_check_mark: Done see [PR][10] | LarsDW223 |                                       |
 | Include        | :ok: Still works             |               |  No action required.                      |
 | Keyboard       | :ballot_box_with_check: see [PR][5] | LarsDW223 | PR has been merged but not released    |
-| LaTex          | :ballot_box_with_check: see [PR][13] | LarsDW223 |                                           |
+| LaTex          | :ballot_box_with_check: see [PR][13] | LarsDW223 |                                       |
 | Math2/Mathpublish | :ok: Still works          | LarsDW223     | No action required. |
 | Mimetex        | :ok: Still works             |               | No action required.                       |
 | Note           | :ballot_box_with_check: see [PR][15] | LarsDW223 | Pull-request pending.                 |
