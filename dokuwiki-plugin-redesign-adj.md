@@ -37,7 +37,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Filelist       | :white_check_mark: Done see [PR][11] | LarsDW223 |                                       |
 | Geotag         | :white_check_mark: Done see [PR][10] | LarsDW223 |                                       |
 | Include        | :ok: Still works             |               |  No action required.                      |
-| Keyboard       | :ballot_box_with_check: see [PR][5] | LarsDW223 | PR has been merged but not released    |
+| Keyboard       | :ballot_box_with_check: see [PR][9] | LarsDW223 | PR has been merged but not released    |
 | LaTex          | :ballot_box_with_check: see [PR][13] | LarsDW223 |                                       |
 | Math2/Mathpublish | :ok: Still works          | LarsDW223     | No action required. |
 | Mimetex        | :ok: Still works             |               | No action required.                       |
