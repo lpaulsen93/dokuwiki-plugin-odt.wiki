@@ -41,7 +41,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | LaTex          | :ballot_box_with_check: see [PR][13] | LarsDW223 |                                       |
 | Math2/Mathpublish | :ok: Still works          | LarsDW223     | No action required. |
 | Mimetex        | :ok: Still works             |               | No action required.                       |
-| Note           | :ballot_box_with_check: see [PR][15] | LarsDW223 | Pull-request pending.                 |
+| Note           | :white_check_mark: Done see [Commit][15] | LarsDW223 | Pull-request pending.             |
 | Nspages        | :ok: Still works             |               | No action required.                       |
 | Pagebreak      | :ok: Still works             |               | No action required.                       |
 | Sapnotelink    | :white_check_mark: see [Commit][4] | LMS235              | Add Support for old and new version                                          |
@@ -66,6 +66,6 @@ The **Remarks** column can be used to give some more  detailed information about
 [12]: https://github.com/dwp-forge/columns/pull/4
 [13]: https://github.com/marklundeberg/dokuwiki-plugin-latex/pull/7
 [14]: https://github.com/LarsGit223/dokuwiki-plugin-fields/commit/c6e922a4427970e5e6e1363055ea9cd5ca24100e
-[15]: https://github.com/abompard/dokuwiki_note/pull/1
+[15]: https://github.com/LarsGit223/dokuwiki_note/commit/a94870dc92776e7c84dac9f8c41fb85fa531527e
 [16]: https://github.com/samwilson/dokuwiki-plugin-definitionlist/pull/9
 [17]: https://github.com/lmachucab/dw-plugin-divalign2/pull/2
