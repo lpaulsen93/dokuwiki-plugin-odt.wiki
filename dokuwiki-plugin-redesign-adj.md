@@ -41,7 +41,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | LaTex          | :ballot_box_with_check: see [PR][13] | LarsDW223 |                                       |
 | Math2/Mathpublish | :ok: Still works          | LarsDW223     | No action required. |
 | Mimetex        | :ok: Still works             |               | No action required.                       |
-| Note           | :white_check_mark: Done see [Commit][15] | LarsDW223 | Pull-request pending.             |
+| Note           | :white_check_mark: Done see [Commit][15] | LarsDW223 |                                   |
 | Nspages        | :ok: Still works             |               | No action required.                       |
 | Pagebreak      | :ok: Still works             |               | No action required.                       |
 | Sapnotelink    | :white_check_mark: see [Commit][4] | LMS235              | Add Support for old and new version                                          |
