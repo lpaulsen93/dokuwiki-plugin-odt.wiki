@@ -30,7 +30,7 @@ The **Remarks** column can be used to give some more  detailed information about
 | Columns        | :white_check_mark: Done see [PR][12] | LarsDW223 |                                    |
 | Comment        | :ok: Still works            |               |  No action required.                    |
 | Definitionlist | :white_check_mark: Done see [PR][16] | LarsDW223 |                                    |
-| DivAlign2      | :ballot_box_with_check: see [PR][17] | LarsDW223 | Pull-request pending.      |
+| DivAlign2      | :ballot_box_with_check: see [PR][17] | LarsDW223 | Pull-request has been merged but not released.      |
 | Emphasis       | :white_check_mark: see [PR][2]| LarsDW223    |                                   |
 | Exttab3        | :white_check_mark: Done see [PR][3]| LarsDW223    | The old code also worked with the branch redesign but I added new code because it looks nicer and is closer to the XHTML code.                                  |
 | Fields         | :white_check_mark: Done see [Commit][14] | LarsDW223 |                                   |
